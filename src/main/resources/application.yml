@@ -9,6 +9,9 @@ spring:
   cloud:
     config:
       server:
+        git:
+          uri: https://github.com/ashanrupasingha/cloud-project-configaration.git
+          search-paths: platform,servises
         native:
           search-locations: classpath:/configurations/
 
